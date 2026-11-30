@@ -478,6 +478,21 @@ select,
   border-top: 0;
 }
 
+.home-centered-section .section-heading {
+  display: block;
+  text-align: center;
+}
+
+.home-centered-section .section-heading p {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.home-centered-section .section-heading .text-link {
+  justify-content: center;
+  margin-top: 20px;
+}
+
 @media (max-width: 720px) {
   .section-heading h2,
   .practice-intro h1 {
