@@ -340,6 +340,117 @@ SELECT * FROM mystery`, '[ PROJ ]'),
 +-----------------+
 plant pixels
 watch them grow`, '[ PROJ ]'),
+
+  'sales-dashboard': () => frame('Sales Dashboard', String.raw`
++---------------------------+
+| revenue  | orders | AOV   |
+|  Rp2.4jt |   148  | 16.2k |
++---------------------------+
+| month     |||||          |
+| category  ||||||| ||     |
++---------------------------+
+data -> insight -> decision`, '[ PROJ ]'),
+
+  'churn-predictor': () => frame('Churn Predictor', String.raw`
+       (o)-----(o)
+        | \   / |
+       (o)  |  (o)
+        |   |   |
+       [predict]
+       stay / churn
+precision + recall + ethics`, '[ PROJ ]'),
+
+  'spam-classifier': () => frame('Spam Classifier', String.raw`
+   .-----------.
+  /  INBOX     \
+  | [x] spam   |
+  | [v] message|
+  | [v] hello  |
+   '-----------'
+TF-IDF -> model -> label`, '[ PROJ ]'),
+
+  'sentiment-api': () => frame('Sentiment API', String.raw`
+POST /predict
+  { text: "sangat baik" }
+           |
+       [ model ]
+           |
+  { label: positive }
+status: 200 · tested`, '[ PROJ ]'),
+
+  'react-dashboard': () => frame('React Dashboard', String.raw`
++----------+----------------+
+| metrics  |  trend chart   |
+|  Users   |   /\    /\    |
+|  Revenue|  /  \__/  \__ |
++----------+----------------+
+| filter   | data table    |
++----------+----------------+
+components + state + a11y`, '[ PROJ ]'),
+
+  'node-api': () => frame('Node API', String.raw`
+GET    /tasks
+POST   /tasks
+PATCH  /tasks/:id
+DELETE /tasks/:id
+           |
+       [ SQLite ]
+           |
+   JSON + validation + tests`, '[ PROJ ]'),
+
+  'offline-notes-pwa': () => frame('Offline Notes PWA', String.raw`
+      .---------.
+      | NOTES   |
+      | [hello] |
+      | [todo]  |
+      '---------'
+   offline  v  online
+IndexedDB + Service Worker
+install -> write -> reopen`, '[ PROJ ]'),
+
+  'log-analyzer': () => frame('Log Analyzer', String.raw`
+10:00 ERROR /checkout 120ms
+10:01 INFO  /home      8ms
+10:02 ERROR /checkout 340ms
+           |
+   errors + latency + spikes
+           |
+      report.md`, '[ PROJ ]'),
+
+  'file-organizer': () => frame('File Organizer', String.raw`
+downloads/
+  photo.jpg  -> images/
+  report.pdf -> documents/
+  data.zip   -> archives/
+  README     -> unknown/
+dry-run -> confirm -> undo`, '[ PROJ ]'),
+
+  'pathfinder-visualizer': () => frame('Pathfinder Visualizer', String.raw`
++-------------------+
+| S . . # . . . . G |
+| . # . # . # . . . |
+| . . . . . . # . . |
+| # # # . # # # . . |
++-------------------+
+BFS / Dijkstra / animate`, '[ PROJ ]'),
+
+  'phaser-arcade': () => frame('Phaser Arcade', String.raw`
++-------------------+
+|  o        *       |
+|   >__     [enemy] |
+|  ____     ____    |
+| LEVEL 01  SCORE 120|
++-------------------+
+jump + collect + survive`, '[ PROJ ]'),
+
+  'accessibility-audit': () => frame('Accessibility Audit', String.raw`
+[ ] semantic landmarks
+[ ] keyboard focus
+[x] form labels
+[x] color contrast
+[ ] screen reader flow
+           |
+before -> fix -> after`, '[ PROJ ]'),
 };
 
 const fallbackArt = tag => frame('CodeQuest', String.raw`

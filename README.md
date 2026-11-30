@@ -32,7 +32,7 @@ Semua materi dapat dipakai gratis tanpa login, komunitas, iklan, backend, API ke
 | Kursus Expert | 23 |
 | Latihan coding | 139 |
 | Kuis konsep | 288 |
-| Proyek terpandu | 6 |
+| Proyek terpandu | 18 |
 
 Setiap track memiliki jalur Menengah dan Expert. Kursus Pemula, Menengah, dan Expert tetap dapat dibuka langsung; prasyarat hanya rekomendasi, bukan penguncian.
 
@@ -49,13 +49,13 @@ Rilis materi saat ini: **2026.11**.
 - **Coding Challenges** — latihan tambahan dari bank soal yang tersedia.
 - **Materi Exercism** — 132 masalah unik dengan 320 varian editor lokal Python/JavaScript/SQLite, serta katalog **85 bahasa dan 8.317 varian latihan** yang dapat dicari dan difilter.
 - **Materi W3Schools** — katalog **35 topik dan 3.946 materi** (3.878 tutorial + 68 latihan) dengan ringkasan orisinal berbahasa Indonesia, filter, pencarian, dan tautan resmi.
-- **Guided Projects** — enam proyek dengan langkah dan checklist penilaian mandiri.
+- **Guided Projects** — 18 proyek portofolio lintas web, data, machine learning, API, otomasi, algoritma, game, dan aksesibilitas dengan langkah serta checklist penilaian mandiri.
 - **30 Hari Coding** — tantangan membangun kebiasaan belajar harian.
 - **Builds** — ruang membuat website dengan HTML, CSS, dan JavaScript, lengkap dengan live preview, penyimpanan lokal, dan unduhan HTML. Maksimal 30 proyek.
 - **PWA** — dapat dipasang ke layar utama HP atau desktop tanpa APK, Play Store, atau Android Studio.
 - **Offline** — materi, editor, ilustrasi ASCII, dan runtime Python/SQLite tersedia setelah persiapan awal selesai.
 - **UI ASCII menyeluruh** — font monospace sistem, border teknikal, sudut kotak, shadow blok, aksen garis ganda, serta tema gelap/terang yang responsif.
-- **Grafis ASCII art** — latar, peta, karakter, ikon aplikasi, serta 61 ilustrasi kursus dan 6 ilustrasi proyek yang unik per bidang dan level.
+- **Grafis ASCII art** — latar, peta, karakter, ikon aplikasi, serta 61 ilustrasi kursus dan 18 ilustrasi proyek yang unik per bidang dan level.
 - **ASCII detail tinggi** — hero memakai ilustrasi ASCII pilihan pengguna; setiap track memakai foto realistis dengan ramp detail, warna asli, dan crop mengisi frame (`cover`). Sejumlah track memakai metafora alam: portrait ular Python, ladang tulip kuning untuk CSS, sawah untuk HTML, sinar matahari di hutan untuk JavaScript, pemandangan bawah laut untuk SQL, dan sungai bercabang untuk Git.
 - **Tanpa pelacakan aplikasi** — tidak ada akun, analytics aplikasi, atau iklan.
 
