@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { projects } from '../src/data/projects.js';
 import { courses } from '../src/data/index.js';
 import { getProjectArt } from '../src/ascii-art.js';
+import { asciiProjectPhotos } from '../src/ascii-project-photos.js';
 
 const originalIds = ['personal-page', 'pomodoro', 'budget', 'quiz-game', 'data-detective', 'pixel-garden'];
 const portfolioIds = ['sales-dashboard', 'churn-predictor', 'spam-classifier', 'sentiment-api', 'react-dashboard', 'node-api', 'offline-notes-pwa', 'log-analyzer', 'file-organizer', 'pathfinder-visualizer', 'phaser-arcade', 'accessibility-audit'];
@@ -33,6 +34,13 @@ test('portfolio projects include deployment or documentation handoff steps', () 
     const project = projects.find(item => item.id === id);
     const finalStep = project.steps.at(-1);
     assert.match(`${finalStep.title} ${finalStep.text}`, /portofolio|Publikasikan|Deploy|publikasikan|deploy|README|Dokumentasikan/i);
+  }
+});
+
+test('every project card has a photo-based ASCII illustration', () => {
+  for (const project of projects) {
+    assert.ok(asciiProjectPhotos[project.id], `${project.id} has no project illustration`);
+    assert.ok(asciiProjectPhotos[project.id].file.startsWith('ascii-photos/') || asciiProjectPhotos[project.id].file.startsWith('project-photos/'));
   }
 });
 
