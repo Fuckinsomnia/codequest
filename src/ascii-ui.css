@@ -440,6 +440,44 @@ select:focus {
   text-transform: uppercase;
 }
 
+input,
+textarea,
+select,
+.dropdown-menu,
+.lesson-header,
+.lesson-footer,
+.lesson-instructions,
+.panel-toolbar,
+.editor-actions,
+.stdin-input,
+.instruction-title,
+.code-example,
+.expected,
+.solution,
+.help-item,
+.quiz-option,
+.lesson-drawer,
+.build-toolbar,
+.build-tabs,
+.build-panels > div:first-child,
+.footer-bottom,
+.local-indicator,
+.lesson-position b,
+.free-label,
+.language-tag,
+.lesson-name small,
+.hero-eyebrow,
+.mini-editor,
+.mini-character > div,
+.empty,
+.toast {
+  border: 0 !important;
+}
+
+.dropdown-group + .dropdown-group {
+  border-top: 0;
+}
+
 @media (max-width: 720px) {
   .section-heading h2,
   .practice-intro h1 {
