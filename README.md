@@ -33,6 +33,7 @@ Semua materi dapat dipakai gratis tanpa login, komunitas, iklan, backend, API ke
 | Latihan coding | 139 |
 | Kuis konsep | 288 |
 | Proyek terpandu | 18 |
+| Topik matematika CS | 64 |
 
 Setiap track memiliki jalur Menengah dan Expert. Kursus Pemula, Menengah, dan Expert tetap dapat dibuka langsung; prasyarat hanya rekomendasi, bukan penguncian.
 
@@ -44,11 +45,12 @@ Rilis materi saat ini: **2026.11**.
 - **Editor kode nyata** — Python, JavaScript, SQLite, HTML, dan CSS berjalan langsung di browser.
 - **Validasi latihan** — output Python/JavaScript/SQL dan pemeriksaan tampilan HTML/CSS diperiksa otomatis.
 - **Kuis konsep** — tersedia untuk bahasa atau topik yang belum memiliki runtime khusus.
-- **Progres lokal** — XP, pelajaran selesai, streak harian, lencana bab, bookmark, catatan, dan draft kode tersimpan otomatis.
+- **Progres lokal** — XP, pelajaran selesai, topik matematika, streak harian, lencana bab, bookmark, catatan, dan draft kode tersimpan otomatis.
 - **Sertifikat belajar mandiri** — terbuka setelah seluruh pelajaran dalam satu kursus selesai; dapat dicetak atau disimpan sebagai PDF.
 - **Coding Challenges** — latihan tambahan dari bank soal yang tersedia.
 - **Materi Exercism** — 132 masalah unik dengan 320 varian editor lokal Python/JavaScript/SQLite, serta katalog **85 bahasa dan 8.317 varian latihan** yang dapat dicari dan difilter.
 - **Materi W3Schools** — katalog **35 topik dan 3.946 materi** (3.878 tutorial + 68 latihan) dengan ringkasan orisinal berbahasa Indonesia, filter, pencarian, dan tautan resmi.
+- **Matematika untuk Computer Science** — 12 modul dan 64 topik orisinal mencakup aljabar linear, kalkulus, gradient descent, probabilitas, statistik, matematika diskrit, analisis algoritma, metode numerik, grafis, keamanan, dan machine learning, lengkap dengan lab interaktif.
 - **Guided Projects** — 18 proyek portofolio lintas web, data, machine learning, API, otomasi, algoritma, game, dan aksesibilitas dengan langkah serta checklist penilaian mandiri.
 - **30 Hari Coding** — tantangan membangun kebiasaan belajar harian.
 - **Builds** — ruang membuat website dengan HTML, CSS, dan JavaScript, lengkap dengan live preview, penyimpanan lokal, dan unduhan HTML. Maksimal 30 proyek.
