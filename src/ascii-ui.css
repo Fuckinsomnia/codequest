@@ -163,7 +163,7 @@ select,
 input,
 textarea,
 select {
-  border-style: dashed;
+  border-style: solid;
 }
 
 input:focus,
@@ -249,7 +249,7 @@ select:focus {
 
 .dropdown-menu {
   border-width: 1px;
-  border-style: dashed;
+  border-style: solid;
   background-image: repeating-linear-gradient(0deg, transparent 0 3px, #ffffff05 3px 4px);
 }
 
@@ -268,7 +268,7 @@ select:focus {
 .build-toolbar,
 .build-tabs,
 .footer-bottom {
-  border-style: dashed;
+  border-style: solid;
 }
 
 .top-note,
@@ -297,7 +297,7 @@ select:focus {
 .free-label,
 .language-tag,
 .lesson-name small {
-  border: 1px dashed currentColor;
+  border: 1px solid currentColor;
 }
 
 .hero-eyebrow,
@@ -314,7 +314,7 @@ select:focus {
 .hero-eyebrow {
   display: inline-block;
   padding: 7px 12px;
-  border-block: 1px dashed #ffd21a88;
+  border-block: 1px solid #ffd21a88;
 }
 
 .hero-button {
@@ -352,7 +352,7 @@ select:focus {
 
 .instruction-title,
 .help-heading {
-  border-style: dashed;
+  border-style: solid;
 }
 
 .quiz-content h2,
@@ -373,12 +373,12 @@ select:focus {
 }
 
 .toast {
-  border-style: dashed;
+  border-style: solid;
 }
 
 .spinner {
   border-radius: 0;
-  border-style: dashed;
+  border-style: solid;
 }
 
 .certificate {
@@ -417,7 +417,7 @@ select:focus {
 
 .dropdown-group + .dropdown-group {
   margin-top: 5px;
-  border-top: 1px dashed var(--line);
+  border-top: 1px solid var(--line);
 }
 
 .learn-menu a {
